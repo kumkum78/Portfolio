@@ -2,40 +2,40 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Brainwave",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "A modern frontend project focused on smooth UI interactions, responsive layouts, and reusable React components with a clean, product-like visual experience.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
+    tags: ["React", "Vite", "Tailwind CSS", "JavaScript", "Responsive UI"],
     link: "#",
     github: "#",
   },
   {
-    title: "E-Commerce Platform",
+    title: "Portfolio Website",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "A personal portfolio website showcasing projects, skills, and frontend experience with polished visual design, animated sections, and an engaging user journey.",
     image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
+    tags: ["React", "Tailwind CSS", "UI Design", "Animation"],
     link: "#",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "iPhone Website",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "A product-style website inspired by Apple design language with strong visual hierarchy, smooth transitions, and responsive behavior across devices.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
+    tags: ["HTML", "CSS", "JavaScript", "GSAP", "Responsive Design"],
     link: "#",
     github: "#",
   },
   {
-    title: "Project Management Tool",
+    title: "Recipedia",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
+      "A full-stack recipe platform with authentication, recipe discovery, and rich content workflows, built with a user-friendly frontend and secure backend integration.",
     image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
+    tags: ["React", "Node.js", "Express.js", "MongoDB", "JWT"],
+    link: "https://github.com/kumkum78/recipedia",
+    github: "https://github.com/kumkum78/recipedia",
   },
 ];
 
@@ -52,15 +52,14 @@ export const Projects = () => {
             Featured Work
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Projects that
+            Featured Projects
             <span className="font-serif italic font-normal text-white">
               {" "}
-              make an impact.
+              I've built.
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            A selection of my recent work, from complex web applications to
-            innovative tools that solve real-world problems.
+            A selection of full-stack projects showcasing React, Node.js, MongoDB, and modern web technologies with real-world applications.
           </p>
         </div>
 
@@ -73,11 +72,11 @@ export const Projects = () => {
               style={{ animationDelay: `${(idx + 1) * 100}ms` }}
             >
               {/* Image */}
-              <div className="relative overflow-hidden aspect-video">
+              <div className="relative overflow-hidden aspect-video bg-surface/70">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
                 />
                 <div
                   className="absolute inset-0 

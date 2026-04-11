@@ -11,23 +11,23 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
   "React",
-  "Next.js",
-  "TypeScript",
-  "Node.js",
-  "GraphQL",
-  "PostgreSQL",
-  "MongoDB",
-  "Redis",
-  "Docker",
-  "AWS",
-  "Vercel",
+  "JavaScript",
+  "Redux",
+  "HTML5",
+  "CSS3",
   "Tailwind CSS",
-  "Prisma",
-  "Jest",
-  "Cypress",
-  "Figma",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "REST APIs",
+  "Next.js",
+  "GraphQL",
+  "Vue",
+  "Socket.IO",
+  "JWT",
+  "Vercel",
   "Git",
-  "GitHub Actions",
+  "GitHub",
 ];
 
 export const Hero = () => {
@@ -69,36 +69,34 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • React Specialist
+                Frontend Developer • React Specialist
               </span>
             </div>
 
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Crafting <span className="text-primary glow-text">digital</span>
+                Crafting <span className="text-primary glow-text">responsive</span>
                 <br />
-                experiences with
+                web experiences
                 <br />
                 <span className="font-serif italic font-normal text-white">
-                  precision.
+                  with React.
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Pedro Machado — a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
+                Hi, I'm Kumkum Motwani — a frontend-focused developer and Computer and Communication Engineering student at The LNM Institute of Information Technology. I specialize in building responsive, interactive, and performant web applications using React, JavaScript, and modern CSS with a strong emphasis on clean architecture and user experience.
               </p>
             </div>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
               <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
+                Get In Touch <ArrowRight className="w-5 h-5" />
               </Button>
               <AnimatedBorderButton>
                 <Download className="w-5 h-5" />
-                Download CV
+                View Resume
               </AnimatedBorderButton>
             </div>
 
@@ -121,7 +119,7 @@ export const Hero = () => {
             </div>
           </div>
           {/* Right Column - Profile Image */}
-          <div className="relatice animate-fade-in animation-delay-300">
+          <div className="relative animate-fade-in animation-delay-300">
             {/* Profile Image */}
             <div className="relative max-w-md mx-auto">
               <div
@@ -130,12 +128,18 @@ export const Hero = () => {
               from-primary/30 via-transparent 
               to-primary/10 blur-2xl animate-pulse"
               />
-              <div className="relative glass rounded-3xl p-2 glow-border">
-                <img
-                  src="/profile-photo.jpg"
-                  alt="Pedro Machado"
-                  className="w-full aspect-[4/5] object-cover rounded-2xl"
-                />
+              <div className="relative glass rounded-3xl p-2 glow-border overflow-hidden">
+                <div className="relative rounded-2xl overflow-hidden">
+                  <img
+                    src="/photo.jpeg"
+                    alt="Kumkum Motwani"
+                    className="w-full aspect-[4/5] object-cover rounded-2xl brightness-[0.88] contrast-105 saturate-[0.85]"
+                    style={{ filter: "hue-rotate(-8deg)" }}
+                  />
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-[#20b2a6]/25 via-transparent to-[#0891b2]/20 mix-blend-soft-light pointer-events-none" />
+                  <div className="absolute inset-0 rounded-2xl bg-[#07161b]/20 mix-blend-multiply pointer-events-none" />
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-transparent via-transparent to-primary/15 pointer-events-none" />
+                </div>
 
                 {/* Floating Badge */}
                 <div className="absolute -bottom-4 -right-4 glass rounded-xl px-4 py-3 animate-float">
@@ -150,7 +154,7 @@ export const Hero = () => {
                 <div className="absolute -top-4 -left-4 glass rounded-xl px-4 py-3 animate-float animation-delay-500">
                   <div className="text-2xl font-bold text-primary">5+</div>
                   <div className="text-xs text-muted-foreground">
-                    Years Exp.
+                    Frontend Projects.
                   </div>
                 </div>
               </div>

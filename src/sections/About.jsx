@@ -1,28 +1,29 @@
-import { Code2, Lightbulb, Rocket, Users } from "lucide-react";
+import { Code2, Lightbulb, Rocket, Palette } from "lucide-react";
 
 const highlights = [
   {
     icon: Code2,
-    title: "Clean Code",
+    title: "React Expert",
     description:
-      "Writing maintainable, scalable code that stands the test of time.",
+      "Building reusable components and managing state with modern React patterns.",
+  },
+  {
+    icon: Palette,
+    title: "UI Design",
+    description:
+      "Creating pixel-perfect, responsive interfaces that adapt to any screen size.",
   },
   {
     icon: Rocket,
     title: "Performance",
     description:
-      "Optimizing for speed and delivering lightning-fast user experiences.",
-  },
-  {
-    icon: Users,
-    title: "Collaboration",
-    description: "Working closely with teams to bring ideas to life.",
+      "Optimizing for speed, accessibility, and delivering lightning-fast experiences.",
   },
   {
     icon: Lightbulb,
     title: "Innovation",
     description:
-      "Staying ahead with the latest technologies and best practices.",
+      "Staying ahead with latest frontend technologies and best practices.",
   },
 ];
 
@@ -40,39 +41,28 @@ export const About = () => {
             </div>
 
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-              Building the future,
+              About Me,
               <span className="font-serif italic font-normal text-white">
                 {" "}
-                one component at a time.
+                in a nutshell.
               </span>
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+                I'm a Computer and Communication Engineering student at The LNM Institute of Information Technology (2023-2027) with a passion for building responsive and interactive web applications. My expertise lies in modern frontend technologies like React, JavaScript, HTML5, CSS3, and Tailwind CSS.
               </p>
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+                As a Web Development Intern at Grras Solutions, I developed reusable React components, implemented responsive designs using Flexbox and modern CSS practices, and collaborated with backend developers to integrate REST APIs. I focus on writing clean, maintainable code that prioritizes user experience and performance across all devices.
               </p>
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                I'm passionate about creating pixel-perfect, high-performance interfaces and staying updated with the latest frontend technologies and best practices. My goal is to bridge the gap between design and functionality while delivering seamless user experiences.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "My mission is to create digital experiences that are not just
-                functional, but truly delightful — products that users love to
-                use and developers love to maintain."
+                "Great UX is invisible. My mission is to craft interfaces that are not just functional, but intuitive and delightful — where every pixel serves a purpose."
               </p>
             </div>
           </div>

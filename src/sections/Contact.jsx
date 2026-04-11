@@ -14,19 +14,19 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "pedro@example.com",
-    href: "mailto:pedro@example.com",
+    value: "kumkummotwani94@gmail.com",
+    href: "mailto:kumkummotwani94@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: "+91-9079287336",
+    href: "tel:+919079287336",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "San Francisco, CA",
+    value: "Jaipur, Rajasthan, India",
     href: "#",
   },
 ];
@@ -100,14 +100,14 @@ export const Contact = () => {
             Get In Touch
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Let's build{" "}
+            Get In Touch,
             <span className="font-serif italic font-normal text-white">
-              something great.
+              {" "}
+              Let's Connect!
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Have a project in mind? I'd love to hear about it. Send me a message
-            and let's discuss how we can work together.
+            Have a project, opportunity, or just want to grab coffee? Feel free to get in touch. I'd love to hear from you and discuss how we can collaborate!
           </p>
         </div>
 
@@ -242,9 +242,7 @@ export const Contact = () => {
                 <span className="font-medium">Currently Available</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                I'm currently open to new opportunities and exciting projects.
-                Whether you need a full-time engineer or a freelance consultant,
-                let's talk!
+                I'm currently looking for frontend internship opportunities and would love to connect regarding internships, projects or collaborations.
               </p>
             </div>
           </div>

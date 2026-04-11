@@ -4,33 +4,33 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
-    author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
+      "Kumkum is an exceptional React developer with a keen eye for UI/UX. His component-based architecture and attention to detail significantly improved our application's maintainability.",
+    author: "Team Lead",
+    role: "Grras Solutions Pvt. Ltd.",
     avatar:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
-    author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
+      "Working with Kumkum as a team member was great. He brought fresh perspectives, had a collaborative spirit, and consistently delivered quality code that our team could rely on.",
+    author: "Fellow Developer",
+    role: "Google Developer Student Clubs",
     avatar:
       "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
-    author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
+      "Kumkum's full-stack projects demonstrate strong technical skills and problem-solving abilities. His Recipe Sharing App and Lecture Hall Management System showcase impressive feature implementation.",
+    author: "Technical Mentor",
+    role: "LNMIIT",
     avatar:
       "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "David Kim",
-    role: "CEO, Innovation Hub",
+      "As Team Lead, Kumkum effectively guided our team through technical challenges, managed timelines professionally, and fostered a collaborative learning environment.",
+    author: "Team Member",
+    role: "Google Developer Student Clubs",
     avatar:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
   },
@@ -69,19 +69,19 @@ export const Testimonials = () => {
           text-sm font-medium tracking-wider 
           uppercase animate-fade-in"
           >
-            What People Say
+            Feedback & Reviews
           </span>
           <h2
             className="text-4xl md:text-5xl 
           font-bold mt-4 mb-6 animate-fade-in 
           animation-delay-100 text-secondary-foreground"
           >
-            Kind words from{" "}
+            What others say{" "}
             <span
               className="font-serif italic 
             font-normal text-white"
             >
-              amazing people.
+              about working with me.
             </span>
           </h2>
         </div>

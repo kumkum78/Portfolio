@@ -1,38 +1,47 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "2026",
+    role: "Brainwave",
+    company: "Personal Project",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Built a modern frontend-focused web experience with clean UI patterns, reusable components, and responsive layouts to deliver a polished product feel.",
+    technologies: ["React", "Vite", "Tailwind CSS", "JavaScript", "Responsive UI"],
     current: true,
   },
   {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
+    period: "2025",
+    role: "Portfolio Project",
+    company: "Personal Project",
     description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
+      "Designed and developed a personal portfolio website to showcase projects, technical skills, and frontend development experience with interactive sections and timeline-based storytelling.",
+    technologies: ["React", "Tailwind CSS", "Animations", "Component Design"],
     current: false,
   },
   {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
+    period: "2025",
+    role: "Web Development Intern",
+    company: "Grras Solutions Pvt. Ltd.",
     description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
+      "Developed and maintained reusable, responsive frontend components using React, JavaScript, HTML5, and CSS3. Built mobile-, tablet-, and desktop-friendly layouts using Flexbox and modern responsive design practices. Collaborated with backend developers to integrate REST APIs and render dynamic content efficiently. Implemented frontend performance optimizations and improved component reusability across the application.",
+    technologies: ["React", "JavaScript", "HTML5", "CSS3", "REST APIs", "Responsive Design", "Flexbox"],
     current: false,
   },
   {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
-    company: "Self-Employed",
+    period: "2024",
+    role: "Apple iPhone Website",
+    company: "Personal Project",
     description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
+      "Created a product-style frontend website inspired by Apple aesthetics, focusing on visual hierarchy, smooth transitions, responsive behavior, and engaging UI interactions.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "GSAP", "Responsive Design"],
+    current: false,
+  },
+  {
+    period: "2024",
+    role: "Recipedia",
+    company: "Full-Stack Project",
+    description:
+      "Built a recipe sharing platform with authentication, recipe discovery, media-rich posts, and secure API integration while maintaining a user-friendly frontend experience.",
+    technologies: ["React", "Node.js", "Express.js", "MongoDB", "JWT"],
     current: false,
   },
 ];
@@ -52,17 +61,17 @@ export const Experience = () => {
             className="text-secondary-foreground text-sm
            font-medium tracking-wider uppercase animate-fade-in"
           >
-            Career Journey
+            Frontend Experience
           </span>
           <h2
             className="text-4xl md:text-5xl font-bold
            mt-4 mb-6 animate-fade-in animation-delay-100
             text-secondary-foreground"
           >
-            Experience that{" "}
+            Building Interfaces,
             <span className="font-serif italic font-normal text-white">
               {" "}
-              speaks volumes.
+              One Component at a Time.
             </span>
           </h2>
 
@@ -70,8 +79,7 @@ export const Experience = () => {
             className="text-muted-foreground
            animate-fade-in animation-delay-200"
           >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
+            My professional experience in frontend development, focused on building responsive, interactive, and high-performance web applications.
           </p>
         </div>
 
